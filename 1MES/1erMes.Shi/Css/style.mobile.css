@@ -9,8 +9,8 @@ body {
   height: 62vw !important;
   max-width: 98vw;
   max-height: 80vw;
-  min-width: 180px;
-  min-height: 180px;
+  min-width: 100px;
+  min-height: 100px;
   position: absolute;
   top: 48%;
   left: 50%;
